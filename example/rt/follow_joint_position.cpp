@@ -93,8 +93,8 @@ int main() {
   using namespace std;
   using namespace rokae::RtSupportedFields;
 
-  string remoteIP = "192.168.0.160";
-  string localIP = "192.168.0.100";
+  string remoteIP = "192.168.22.160";
+  string localIP = "192.168.22.100";
   error_code ec;
   std::thread updater;
   xMateRobot robot;

@@ -22,9 +22,9 @@ std::ostream &os = std::cout;
 int main() {
   using namespace std;
   try {
-    std::string ip = "192.168.0.160";
+    std::string ip = "192.168.22.160";
     std::error_code ec;
-    rokae::StandardRobot robot(ip, "192.168.0.180");
+    rokae::StandardRobot robot(ip, "192.168.22.100");
     robot.setOperateMode(rokae::OperateMode::automatic,ec);
     robot.setRtNetworkTolerance(20, ec);
     robot.setMotionControlMode(MotionControlMode::RtCommand, ec);

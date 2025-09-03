@@ -24,7 +24,7 @@ static const std::unordered_map<std::string, char> ConsoleInput = {
 
 int main() {
   try {
-    std::string ip = "192.168.0.160";
+    std::string ip = "192.168.22.160";
     std::error_code ec;
     rokae::xMateRobot robot(ip); // ****   xMate 6-axis
 

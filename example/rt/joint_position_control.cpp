@@ -20,7 +20,7 @@ int main() {
   rokae::xMateRobot robot;
   std::error_code ec;
   try {
-    robot.connectToRobot("192.168.0.160", "192.168.0.100"); // 本机地址192.168.0.100
+    robot.connectToRobot("192.168.22.160", "192.168.22.100"); // 本机地址192.168.0.100
   } catch (const std::exception &e) {
     print(std::cerr, e.what());
     return 0;

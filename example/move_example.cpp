@@ -404,7 +404,7 @@ int main() {
     using namespace rokae;
 
     // *** 1. 连接机器人 ***
-    std::string ip = "192.168.0.160";
+    std::string ip = "192.168.22.160";
     std::error_code ec;
     rokae::xMateRobot robot(ip); // ****   xMate 6-axis
 

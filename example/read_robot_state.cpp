@@ -19,7 +19,7 @@ void WaitRobot(BaseRobot *robot);
 int main() {
   try {
     using namespace RtSupportedFields;
-    xMateRobot robot("192.168.0.160", "192.168.0.100");
+    xMateErProRobot robot("192.168.22.160", "192.168.22.100");
     error_code ec;
     std::ostream &os = std::cout;
     robot.setMotionControlMode(rokae::MotionControlMode::NrtCommand, ec);

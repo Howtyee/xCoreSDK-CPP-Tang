@@ -159,9 +159,9 @@ void zeroTorque(Cobot<DoF> &robot) {
 
 int main() {
   try {
-    std::string ip = "192.168.0.160";
+    std::string ip = "192.168.22.160";
     std::error_code ec;
-    rokae::xMateErProRobot robot(ip, "192.168.0.100"); // ****   xMate 7-axis
+    rokae::xMateErProRobot robot(ip, "192.168.22.100"); // ****   xMate 7-axis
     robot.setOperateMode(rokae::OperateMode::automatic, ec);
     robot.setMotionControlMode(MotionControlMode::RtCommand, ec);
     robot.setPowerState(true, ec);

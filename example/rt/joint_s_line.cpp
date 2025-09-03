@@ -18,9 +18,9 @@ using namespace rokae;
 int main() {
   using namespace std;
   try {
-    std::string ip = "192.168.0.160";
+    std::string ip = "192.168.22.160";
     std::error_code ec;
-    rokae::xMateErProRobot robot(ip, "192.168.0.100"); // 本机地址192.168.0.100
+    rokae::xMateErProRobot robot(ip, "192.168.22.100"); // 本机地址192.168.0.100
 
     robot.setOperateMode(rokae::OperateMode::automatic,ec);
     robot.setMotionControlMode(MotionControlMode::RtCommand, ec);

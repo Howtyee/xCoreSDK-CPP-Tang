@@ -21,7 +21,7 @@ void printHelp();
 
 int main() {
   try {
-    std::string ip = "192.168.0.160";
+    std::string ip = "192.168.22.160";
     error_code ec;
     std::vector<std::string> paths;
     xMateRobot robot(ip); // xMate 6轴机型

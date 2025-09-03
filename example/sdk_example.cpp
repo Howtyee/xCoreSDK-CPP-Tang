@@ -261,7 +261,7 @@ void example_setCollisionDetection(Cobot<dof> *robot) {
 int main() {
   try {
     // *** 1. 连接机器人 ***
-    std::string ip = "192.168.0.160";
+    std::string ip = "192.168.22.160";
     std::error_code ec;
     xMateRobot robot(ip);  // 此处连接的是协作6轴机型
 

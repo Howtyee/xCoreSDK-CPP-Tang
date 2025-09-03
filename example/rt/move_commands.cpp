@@ -19,9 +19,9 @@ using namespace rokae;
 int main() {
   using namespace std;
   try {
-    std::string ip = "192.168.0.160";
+    std::string ip = "192.168.22.160";
     std::error_code ec;
-    rokae::xMateErProRobot robot(ip, "192.168.0.180"); // ****   XMate 7-axis
+    rokae::xMateErProRobot robot(ip, "192.168.22.100"); // ****   XMate 7-axis
     robot.setOperateMode(rokae::OperateMode::automatic,ec);
     // 若程序运行时控制器已经是实时模式，需要先切换到非实时模式后再更改网络延迟阈值，否则不生效
     robot.setRtNetworkTolerance(20, ec);

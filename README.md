@@ -65,6 +65,14 @@ sudo apt install cmake
 * `XCORE_USE_XMATE_MODEL` - 是否使用xMate模型库进行运动学和动力学计算。目前支持Linux x86_64和Windows 64bit。 
 
 ## 使用方法
+
+# 直接增量编译
+cmake --build build -j"$(nproc)"
+
+# 安装并覆盖旧版本
+cmake --install build --prefix "$HOME/rokae/xcore"
+
+
 ### 硬件设置
 xCore SDK通过以太网（TCP/IP）连接机器人。如果只使用非实时控制，对网络的要求并不高，通过有线或无线连接皆可，使工作站PC和机器人连接同一局域网。
 如果使用实时模式，建议通过有线网直连机器人，以保证网络稳定性。

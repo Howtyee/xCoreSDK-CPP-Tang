@@ -132,7 +132,7 @@ void xMateEr3_model(xMateModel<6> &model) {
 int main() {
   bool test_Er3 = false;
   try {
-    std::string ip = "192.168.0.160";
+    std::string ip = "192.168.22.160";
 
     if(test_Er3) {
       rokae::xMateRobot robot(ip); // ****   xMate 6-axis
